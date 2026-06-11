@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-06-11T05:58:46.536Z",
+  "cwd": "E:\\saravanan_project",
+  "pythonMlDir": "E:\\saravanan_project\\python_ml",
+  "filesInDir": [
+    "api_backend.py",
+    "backend_debug.log",
+    "backend_err.log",
+    "data_processor.py",
+    "model_trainer.py",
+    "README.md",
+    "requirements.txt",
+    "__init__.py"
+  ],
+  "pythonVersion": "Error: Command failed: python3 --version\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n",
+  "loggerContents": {
+    "backend_debug.log": "",
+    "backend_err.log": "ot found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n\n[SERVER] Python Backend exited with code 9009 at 2026-06-11T05:57:18.028Z\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n\n[SERVER] Python Backend exited with code 9009 at 2026-06-11T05:57:33.174Z\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n\n[SERVER] Python Backend exited with code 9009 at 2026-06-11T05:57:48.328Z\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n\n[SERVER] Python Backend exited with code 9009 at 2026-06-11T05:58:03.498Z\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n\n[SERVER] Python Backend exited with code 9009 at 2026-06-11T05:58:18.649Z\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r\n\n[SERVER] Python Backend exited with code 9009 at 2026-06-11T05:58:33.798Z\n",
+    "checker_debug.log": "Does not exist"
+  },
+  "envKeys": [
+    "NODE",
+    "NODE_ENV"
+  ]
+}

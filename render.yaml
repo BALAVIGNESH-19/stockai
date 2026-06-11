@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: storm-bird-ai
+    env: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: GEMINI_API_KEY
+        sync: false # User needs to paste their key in the Render dashboard
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.git
+.firebase
+firebase-debug.log
+debug_dump.json
+error_async.txt
+error_init.txt
+start_success.txt
+trying_start.txt
+python_ml/__pycache__
+python_ml/*.pkl
